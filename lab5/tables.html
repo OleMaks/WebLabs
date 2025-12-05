@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="[Оленич Максим]">
+    <title>Лаб №4 - Таблиці</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <p>
+                <a href="menu.html" style="font-weight: bold; color: red;">☰ ГОЛОВНЕ МЕНЮ</a> |
+                <a href="author.html">Про автора</a> | 
+                <a href="company.html">Про фірму</a> | 
+                <a href="news.html">Новини</a> |
+                <a href="lists.html">Списки</a> |
+                <a href="table.html" class="active-page">Таблиці (Лаб 4)</a>
+            </p>
+        </nav>
+    </header>
+
+    <main class="content-container">
+        
+        <h1>Прайс-лист та Характеристики</h1>
+
+        <table id="price-list" class="complex-table" frame="border" cellpadding="10" cellspacing="0">
+            
+            <caption id="main-caption" style="caption-side: top; font-weight: bold; font-size: 1.5em; margin-bottom: 10px;">
+                Детальний прайс-лист меблів "Комфорт"
+            </caption>
+
+            <colgroup style="background-color: #f9f9f9;" dir="ltr">
+                <col style="width: 5%;">
+                <col style="width: 20%;">
+            </colgroup>
+            <colgroup style="background-color: #eafaf1;" dir="ltr">
+                <col style="width: 35%;">
+                <col style="width: 20%;">
+            </colgroup>
+            <colgroup style="background-color: #fff0f0;" dir="ltr">
+                <col style="width: 20%;">
+            </colgroup>
+
+            <thead style="background-color: #2c3e50; color: white;" dir="ltr" align="center">
+                <tr id="header-row-1" class="main-header" valign="middle" char=".">
+                    <th scope="col" rowspan="2" id="h-id">№</th>
+                    <th scope="col" rowspan="2" id="h-name">Назва товару</th>
+                    <th scope="colgroup" colspan="2" id="h-details">Характеристики</th>
+                    <th scope="col" rowspan="2" id="h-price">Ціна (грн)</th>
+                </tr>
+                <tr id="header-row-2" class="sub-header" valign="middle">
+                    <th scope="col" id="h-mat">Матеріал</th>
+                    <th scope="col" id="h-dim">Розміри (см)</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr class="data-row" valign="top">
+                    <td id="cell-1-1">1</td>
+                    <td id="cell-1-2" title="Хіт продажів" lang="uk" dir="ltr">Диван "Оріон"</td>
+                    <td rowspan="2" style="vertical-align: middle; background-color: #fff;">
+                        <strong>Тканина "Велюр"</strong><br>
+                        (Зносостійка)
+                    </td>
+                    <td>200 x 90 x 80</td>
+                    <td>39 000</td>
+                </tr>
+
+                <tr class="data-row" valign="top">
+                    <td>2</td>
+                    <td title="Новинка">Крісло "Віта-Міні"</td>
+                    <td>90 x 90 x 80</td>
+                    <td>7 000</td>
+                </tr>
+
+                <tr class="data-row" valign="top">
+                    <td>3</td>
+                    <td>Стіл "Гігант"</td>
+                    <td>Дуб дерево</td>
+                    <td>250 x 100</td>
+                    <td>12 000</td>
+                </tr>
+
+                <tr class="data-row" valign="top">
+                    <td>4</td>
+                    <td title="Економ варіант">Стілець "Якісний"</td>
+                    <td colspan="2" style="text-align: center; font-style: italic;">
+                        Стандартний пластик
+                    </td>
+                    <td>800</td>
+                </tr>
+            </tbody>
+
+            <tfoot>
+                <tr style="background-color: #bdc3c7; font-weight: bold;">
+                    <td colspan="4" align="right">Середня вартість замовлення:</td>
+                    <td>8 700</td>
+                </tr>
+            </tfoot>
+
+        </table>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 "Комфорт Плюс-Мінус"</p>
+    </footer>
+
+</body>
+</html>

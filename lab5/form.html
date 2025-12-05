@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="[Оленич Максим]">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <p>
+                <a href="menu.html" style="font-weight: bold; color: red;">☰ ГОЛОВНЕ МЕНЮ</a> |
+                <a href="author.html">Про автора</a> | 
+                <a href="company.html">Про фірму</a> | 
+                <a href="news.html">Новини</a> |
+                <a href="lists.html">Списки</a> |
+                <a href="table.html">Таблиці</a> |
+                <a href="form.html" class="active-page">Форма (Лаб 5)</a>
+            </p>
+        </nav>
+    </header>
+
+    <main class="content-container">
+        
+        <h1>Оформлення замовлення меблів</h1>
+
+        <form action="#" method="post" id="order-form" novalidate lang="uk" accept-charset="UTF-8">
+            
+            <fieldset class="form-group" style="border: 2px solid #2c3e50; padding: 20px;" title="Особисті дані">
+                <legend>Контактна інформація</legend>
+
+                <label for="user-email" class="form-label" lang="uk" style="font-weight: bold;">Ваш Email:</label>
+                <input type="email" id="user-email" name="email" class="input-field" 
+                       required multiple size="30" title="Введіть ваш email" 
+                       form="order-form" placeholder="email@example.com">
+                <br><br>
+
+                <label for="user-phone" class="form-label">Телефон:</label>
+                <input type="tel" id="user-phone" name="phone" class="input-field" 
+                       required maxlength="13" placeholder="+380..." title="Формат: +380XXXXXXXXX">
+                <br><br>
+
+                <label for="user-pass" class="form-label">Створіть пароль для кабінету:</label>
+                <input type="password" id="user-pass" name="password" class="input-field" required>
+            </fieldset>
+
+            <fieldset class="form-group" style="border: 2px solid #27ae60; padding: 20px; margin-top: 20px;">
+                <legend>Деталі замовлення</legend>
+
+                <label for="furniture-select" class="form-label">Оберіть товар:</label>
+                <select id="furniture-select" name="product" class="input-field" 
+                        form="order-form" autofocus title="Виберіть меблі" dir="ltr">
+                    <option value="sofa_orion">Диван "Оріон"</option>
+                    <option value="bed_moon">Ліжко "Місячна ніч"</option>
+                    <option value="table_giant">Стіл "Гігант"</option>
+                </select>
+                <br><br>
+
+                <label for="quantity" class="form-label">Кількість:</label>
+                <input type="number" id="quantity" name="amount" class="input-field" 
+                       value="1" min="1" max="10" lang="en">
+                <br><br>
+
+                <label for="city-choice" class="form-label">Місто доставки:</label>
+                <input list="cities" id="city-choice" name="city" class="input-field" placeholder="Почніть вводити...">
+                <datalist id="cities" title="Список міст" lang="uk" style="display: none;">
+                    <option value="Київ">
+                    <option value="Львів">
+                    <option value="Чернівці">
+                    <option value="Одеса">
+                    <option value="Харків">
+                </datalist>
+            </fieldset>
+
+            <fieldset class="form-group" style="border: 2px solid #e67e22; padding: 20px; margin-top: 20px;">
+                <legend>Дата та час доставки</legend>
+
+                <label for="delivery-week" class="form-label">Бажаний тиждень:</label>
+                <input type="week" id="delivery-week" name="week_delivery" class="input-field">
+                <br><br>
+
+                <label for="delivery-time" class="form-label">Точний час:</label>
+                <input type="datetime-local" id="delivery-time" name="time_delivery" class="input-field">
+                <br><br>
+
+                <input type="datetime" name="legacy_date" style="display:none;" value="2025-11-15T00:00:00Z">
+            </fieldset>
+
+            <fieldset class="form-group" style="padding: 20px; margin-top: 20px;">
+                <legend>Додатково</legend>
+
+                <label for="comments" class="form-label">Коментар до замовлення:</label><br>
+                <textarea id="comments" name="message" class="input-field" rows="4" cols="50" wrap="soft" lang="uk"></textarea>
+                <br><br>
+
+                <label class="form-label">Примітка адміністратора (тільки для читання):</label><br>
+                <textarea class="input-field" rows="2" cols="50" disabled>Статус: Очікує підтвердження</textarea>
+                <br><br>
+
+                <label>Наявність товару на складі:</label>
+                <meter id="stock-meter" min="0" max="100" low="30" high="80" optimum="90" value="85" 
+                       dir="ltr" style="width: 100%;" lang="en">85%</meter>
+                
+                <br><br>
+                <details id="terms" class="info-block" open>
+                    <summary>Умови доставки та оплати</summary>
+                    <p>Доставка здійснюється протягом 3-х робочих днів. Оплата можлива карткою або готівкою при отриманні.</p>
+                </details>
+            </fieldset>
+
+            <div style="margin-top: 20px; text-align: center;">
+                <input type="submit" value="✅ ВІДПРАВИТИ ЗАМОВЛЕННЯ" class="submit-btn" 
+                       formtarget="_self" height="50" alt="Кнопка відправки">
+                
+                <br><br>
+                
+                <button type="reset" value="reset" formtarget="_self" formmethod="post" class="reset-btn">
+                    ❌ Очистити форму
+                </button>
+            </div>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 "Комфорт Плюс-Мінус"</p>
+    </footer>
+
+</body>
+</html>

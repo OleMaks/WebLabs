@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="[Оленич Максим]">
+    <link rel="stylesheet" type="text/css" id="main-style" class="global-css" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <p>
+                <a href="menu.html" style="font-weight: bold; color: red;">☰ ГОЛОВНЕ МЕНЮ</a> |
+                <a href="author.html">Про автора</a> | 
+                <a href="company.html">Про фірму</a> | 
+                <a href="news.html">Новини</a> |
+                <a href="lists.html">Списки</a> |
+                <a href="table.html">Таблиці</a>
+            </p>
+        </nav>
+    </header>
+
+    <main class="content-container">
+        
+        <h1>Каталог меблів та послуг</h1>
+
+        <marquee id="promo-banner" behavior="scroll" direction="left" width="100%" bgcolor="#ffe4e1" scrollamount="12" truespeed>
+            🔥 Увага! Сезонний розпродаж: знижки до 40% на всі дивани! Безкоштовна доставка при замовленні від 10 000 грн! 🔥
+        </marquee>
+
+        <h3>Топ-5 популярних моделей (OL)</h3>
+        <ol type="1" start="1" compact class="top-list">
+            <li title="Лідер продажів" value="1">Диван "Оріон" (Ортопедичний)</li>
+            <li style="color: #c0392b;">Ліжко "Сонце" (Акція!)</li>
+            <li value="10">Шафа-купе "Престиж"</li>
+            <li>Крісло офісне "Бос"</li>
+            <li>Стіл обідній "Сімейний"</li>
+        </ol>
+
+        <h3>Категорії меблів (UL)</h3>
+        <ul id="categories" type="square" compact class="cat-list">
+            <li value="square">М'які меблі</li>
+            <li title="Меблі для спальні">Спальні гарнітури</li>
+            <li><nobr class="no-wrap-text">Ексклюзивний-комплект-для-великої-вітальні-з-натурального-дуба-та-шкіри</nobr></li>
+            <li style="list-style-type: disc;">Дитячі меблі</li>
+            <li>Кухонні куточки</li>
+        </ul>
+
+        <h3>Словник меблевих термінів (DL)</h3>
+        <dl id="dictionary" title="Термінологія" lang="uk">
+            <dt dir="ltr">МДФ</dt>
+            <dd>Деревоволокниста плита середньої щільності, використовується для фасадів.</dd>
+            
+            <dt disabled style="color: gray;">ДСП (Застарілий матеріал)</dt>
+            <dd>Деревно-стружкова плита, бюджетний варіант.</dd>
+            
+            <dt>Ламелі</dt>
+            <dd>Гнучкі дерев'яні планки, що служать основою для матраца в ліжках.</dd>
+        </dl>
+
+        <div style="display:none;">
+            <menu type="context" id="hidden-menu">
+                <menuitem label="Оновити" id="m-refresh" class="hidden-item"></menuitem>
+                <command label="Зберегти" class="hidden-cmd" disabled></command>
+            </menu>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 "Комфорт Плюс-Мінус"</p>
+    </footer>
+
+</body>
+</html>
